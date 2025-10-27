@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "badis"
+version = "0.1.0"
+description = "bad redis"
+readme = "README.md"
+requires-python = ">=3.8"
+
+dependencies = []
+
+[project.scripts]
+badis-server = "badis.__main__:main"
+
